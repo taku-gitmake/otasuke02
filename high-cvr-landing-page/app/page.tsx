@@ -712,11 +712,6 @@ export default function BenriyaLP() {
                 {
                   step: "STEP1",
                   title: "お問い合わせ・ご相談",
-                  description: "お電話またはメールからご連絡ください。お困りの内容をヒアリングし、緊急性や対応エリアを確認のうえ、最短で作業スタッフを手配します。概算見積りもその場でお伝えできます。"
-                },
-                {
-                  step: "STEP2",
-                  title: "現場到着・状況の確認",
                   description: (
                     <>
                       <a href="tel:09012674915" className="text-green-600 hover:text-green-700 underline font-medium">お電話</a>
@@ -725,6 +720,11 @@ export default function BenriyaLP() {
                       からご連絡ください。お困りの内容をヒアリングし、緊急性や対応エリアを確認のうえ、最短で作業スタッフを手配します。概算見積りもその場でお伝えできます。
                     </>
                   )
+                },
+                {
+                  step: "STEP2",
+                  title: "現場到着・状況の確認",
+                  description: "経験豊かなスタッフが現場に駆けつけ、作業箇所を丁寧に調査します。粗大ゴミの量や家具の配置、作業環境などを確認し、最適な作業方法を判断します。"
                 },
                 {
                   step: "STEP3",
