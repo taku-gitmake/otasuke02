@@ -617,7 +617,6 @@ export default function BenriyaLP() {
                     />
                   </div>
                   <div className="flex-1">
-                    <h3 className="text-2xl font-bold mb-2 text-gray-800">株式会社ビヌスタ 代表取締役</h3>
                     <h3 className="text-xl text-gray-800 font-bold mb-4">吉沢拓哉</h3>
                     <div className="text-gray-700 space-y-4">
                       <p>
@@ -718,7 +717,14 @@ export default function BenriyaLP() {
                 {
                   step: "STEP2",
                   title: "現場到着・状況の確認",
-                  description: "経験豊かなスタッフが現場に駆けつけ、作業箇所を丁寧に調査します。粗大ゴミの量や家具の配置、作業環境などを確認し、最適な作業方法を判断します。"
+                  description: (
+                    <>
+                      <a href="tel:09012674915" className="text-green-600 hover:text-green-700 underline font-medium">お電話</a>
+                      または
+                      <button onClick={scrollToForm} className="text-green-600 hover:text-green-700 underline font-medium bg-transparent border-none cursor-pointer">メール</button>
+                      からご連絡ください。お困りの内容をヒアリングし、緊急性や対応エリアを確認のうえ、最短で作業スタッフを手配します。概算見積りもその場でお伝えできます。
+                    </>
+                  )
                 },
                 {
                   step: "STEP3",
